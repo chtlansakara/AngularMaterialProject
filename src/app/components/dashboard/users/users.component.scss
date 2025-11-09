@@ -1,0 +1,45 @@
+table
+{
+  width: 100%;
+}
+
+// styles for icon links in table rows
+.pointer
+{
+  cursor: pointer;
+}
+
+
+
+.search
+{
+  color: #1878b0;
+  padding: 0 4px;
+}
+
+.edit
+{
+  color: #1f516f;
+  padding: 0 4px;
+}
+
+.delete
+{
+  color: #e15639;
+  padding: 0 4px;
+}
+
+// styles for the filter form field
+.mat-mdc-form-field
+{
+  font-size: 14px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+
+// space between - in the toolbar
+.example-spacer
+{
+  flex: 1 1 auto;
+}

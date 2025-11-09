@@ -1,0 +1,64 @@
+<div class="container">
+
+  <mat-toolbar>
+    <span>{{addOrEdit}} User</span>
+  </mat-toolbar>
+
+  <mat-card>
+    <!-- adding <form> to create reactive forms -->
+    <form [formGroup]="form" (ngSubmit)="saveUser()">
+      <mat-card-content>
+
+        <mat-grid-list cols="3" rowHeight="100px">
+
+          <mat-grid-tile>
+            <mat-form-field>
+              <mat-label>Username</mat-label>
+              <input formControlName="username" matInput>
+            </mat-form-field>
+          </mat-grid-tile>
+
+          <mat-grid-tile [colspan]="2" rowspan="5">
+            <img src="/user.png" alt="user image" width="250" height="250">
+          </mat-grid-tile>
+
+          <mat-grid-tile>
+            <mat-form-field>
+              <mat-label>First name</mat-label>
+              <input matInput formControlName="firstName">
+            </mat-form-field>
+          </mat-grid-tile>
+
+          <mat-grid-tile>
+            <mat-form-field>
+              <mat-label>Last name</mat-label>
+              <input matInput formControlName="lastName">
+            </mat-form-field>
+          </mat-grid-tile>
+
+          <mat-grid-tile>
+            <mat-form-field>
+              <mat-label>Gender</mat-label>
+              <mat-select formControlName="sex">
+                <mat-option value="Female">Female</mat-option>
+                <mat-option value="Male">Male</mat-option>
+              </mat-select>
+
+            </mat-form-field>
+          </mat-grid-tile>
+
+          <mat-grid-tile>
+            <div style="text-align: right; width: 90%;">
+              <button mat-flat-button style="margin-right: 16px;" routerLink="/dashboard/users">Back</button>
+              <button [disabled]="form.invalid" type="submit" mat-flat-button color="primary">{{buttonText}}</button>
+            </div>
+          </mat-grid-tile>
+
+        </mat-grid-list>
+
+
+      </mat-card-content>
+    </form>
+  </mat-card>
+
+</div>

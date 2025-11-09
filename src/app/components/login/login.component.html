@@ -1,0 +1,22 @@
+<div class="body">
+  <div class="login">
+    <mat-spinner *ngIf="loading" diameter="50"></mat-spinner>
+
+    <form *ngIf="!loading" [formGroup]="form" (ngSubmit)="login()">
+      <img src="/user.png" alt="img" height="60">
+      <h2>Login</h2>
+      <mat-form-field>
+        <mat-label>Username</mat-label>
+        <input type="text" formControlName="username" autocomplete="off" matInput>
+      </mat-form-field>
+
+      <mat-form-field>
+        <mat-label>Password</mat-label>
+        <input type="password" formControlName="password" autocomplete="off" matInput>
+      </mat-form-field>
+
+      <br>
+      <button [disabled]="form.invalid" type="submit" mat-flat-button color="primary">Login</button>
+    </form>
+  </div>
+</div>
